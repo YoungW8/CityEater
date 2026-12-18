@@ -1,0 +1,11 @@
+{
+  "dependencies": {
+    "esbuild": "^0.21.5",
+    "playwright": "^1.62.1",
+    "three": "^0.180.0"
+  },
+  "scripts": {
+    "build": "node build.cjs",
+    "test": "node route.cjs && node test.cjs"
+  }
+}
